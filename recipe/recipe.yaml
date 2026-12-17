@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: libvulkan-loader
-  version: "1.4.363.0"
+  version: "1.4.370.0"
 
 package:
   name: ${{ name }}
@@ -13,7 +13,7 @@ package:
 # See https://github.com/KhronosGroup/Vulkan-Headers#version-tagging-scheme
 source:
   url: https://github.com/KhronosGroup/Vulkan-Loader/archive/refs/tags/vulkan-sdk-${{ version }}.tar.gz
-  sha256: 941eff558fc74f248745fb7df367640cf89a8457f216dae498a74ae14b6ba6f7
+  sha256: 9cee8f35624609197e5d9893867bd49b6be2c527099925bf782c916883abaff3
   patches:
     - disable_macos_framework.patch
     # https://github.com/KhronosGroup/Vulkan-Loader/issues/2017
